@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Estrella X",
+    "short": "Gigante roja en el brazo de Orión",
+    "description": "Una estrella masiva que se encuentra en el brazo de Orión, visible desde el hemisferio norte.",
+    "x": 0.45,
+    "y": 0.55,
+    "zoom": 5
+  },
+  {
+    "title": "Nebulosa Y",
+    "short": "Nebulosa de emisión brillante",
+    "description": "Región con intensa radiación ultravioleta que ioniza el gas circundante.",
+    "x": 0.62,
+    "y": 0.68,
+    "zoom": 6
+  },
+  {
+    "title": "Planeta Z",
+    "short": "Planeta enano con atmósfera tenue",
+    "description": "Objeto rocoso con atmósfera débil, ubicado en el borde del sistema solar.",
+    "x": 0.35,
+    "y": 0.40,
+    "zoom": 4
+  }
+]

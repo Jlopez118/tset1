@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Nebulosa A",
+    "short": "Zona brillante del cúmulo central",
+    "description": "Esta región muestra intensa formación estelar y densas nubes de gas.",
+    "x": 0.45,
+    "y": 0.55,
+    "zoom": 5
+  },
+  {
+    "title": "Estrella B",
+    "short": "Objeto luminoso al sureste",
+    "description": "Estrella joven con actividad solar elevada.",
+    "x": 0.62,
+    "y": 0.68,
+    "zoom": 6
+  },
+  {
+    "title": "Región Oscura C",
+    "short": "Zona de polvo interestelar",
+    "description": "Aquí el gas denso bloquea la luz visible, ideal para observación infrarroja.",
+    "x": 0.35,
+    "y": 0.40,
+    "zoom": 4
+  }
+]

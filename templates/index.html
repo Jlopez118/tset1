@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal Espacial</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Roboto+Condensed:wght@300;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body class="home-page">
+  <div class="overlay"></div>
+  <div class="container">
+    <h1 class="main-title">🌌 Portal Espacial Interactivo</h1>
+    <p class="subtitle">Explora el universo desde tu navegador</p>
+    <div class="cards horizontal">
+      <a href="/viewer/Milkyway" class="card-link">
+        <div class="card"><h2>Vía Láctea</h2><p>Nuestro hogar galáctico.</p></div>
+      </a>
+      <a href="/viewer/Nebulosa" class="card-link">
+        <div class="card"><h2>Nebulosa</h2><p>Regiones de formación estelar.</p></div>
+      </a>
+      <a href="/viewer/Galaxias" class="card-link">
+        <div class="card"><h2>Galaxias</h2><p>Más allá de nuestra vecindad cósmica.</p></div>
+      </a>
+    </div>
+    <div class="reference-box">
+  <a href="/referencias" class="reference-link">📚 Ver referencias utilizadas</a>
+</div>
+
+    <footer class="credits">
+      NASA’s new James Webb Space Telescope wowed Earthlings with this remarkable image.  
+      <br>(Image credit: NASA, ESA, CSA, and STScI)
+    </footer>
+  </div>
+</body>
+</html>
